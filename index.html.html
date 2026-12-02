@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aditi Malu – Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#060a12;--ink:#e9f1f7;--muted:#8fa3b8;--glass:rgba(255,255,255,.055);--bd:rgba(255,255,255,.11);--a1:#2dd4bf;--a2:#60a5fa;--on:#04131a;--glow:.5;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#eef7f8;--ink:#0c2230;--muted:#4b6575;--glass:rgba(255,255,255,.7);--bd:rgba(12,34,48,.12);--a1:#0d9488;--a2:#2563eb;--on:#fff;--glow:.28}}
+:root[data-theme="light"]{--bg:#eef7f8;--ink:#0c2230;--muted:#4b6575;--glass:rgba(255,255,255,.7);--bd:rgba(12,34,48,.12);--a1:#0d9488;--a2:#2563eb;--on:#fff;--glow:.28}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.7 Manrope,system-ui,sans-serif;overflow-x:hidden}
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.aurora i{position:absolute;border-radius:50%;filter:blur(90px);opacity:var(--glow);animation:drift 22s ease-in-out infinite alternate}
+.aurora i:nth-child(1){width:46vmax;height:46vmax;left:-12vmax;top:-10vmax;background:var(--a1)}
+.aurora i:nth-child(2){width:40vmax;height:40vmax;right:-14vmax;top:30vh;background:var(--a2);animation-delay:-8s}
+@keyframes drift{to{transform:translate(6vmax,5vmax) scale(1.12)}}
+@media (prefers-reduced-motion:reduce){.aurora i{animation:none}}
+nav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:center;padding:calc(env(safe-area-inset-top,0px) + .7rem) .75rem 0}
+.pill{display:flex;gap:.2rem;max-width:100%;overflow-x:auto;scrollbar-width:none;padding:.3rem;border-radius:99px;background:var(--glass);border:1px solid var(--bd);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.pill a{color:var(--muted);text-decoration:none;font-weight:500;font-size:.95rem;padding:.4rem .9rem;border-radius:99px;white-space:nowrap}
+.pill a:hover{color:var(--ink);background:var(--glass)}
+a:focus-visible{outline:3px solid var(--a1);outline-offset:3px}
+section{max-width:56rem;margin:0 auto;padding:5rem 1.25rem}
+h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;margin:0;line-height:1}
+h1{font-size:clamp(4rem,17vw,9.5rem);letter-spacing:-.025em}
+h2{font-size:clamp(2.2rem,6vw,3rem);margin-bottom:1.5rem}
+h3{font-size:1.1rem;font-weight:700;margin:0 0 .5rem}
+#home{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-top:6rem}
+.role{font-size:1.2rem;font-weight:500;margin:1.25rem 0 .4rem}
+.sub{color:var(--muted);max-width:32rem;margin:0 auto}
+.cta{display:flex;gap:.75rem;flex-wrap:wrap;justify-content:center;margin-top:2rem}
+.btn{padding:.8rem 1.5rem;border-radius:99px;font-weight:700;text-decoration:none;color:var(--ink);background:var(--glass);border:1px solid var(--bd);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.btn.main{background:linear-gradient(120deg,var(--a1),var(--a2));color:var(--on);border-color:transparent}
+.card{background:var(--glass);border:1px solid var(--bd);border-radius:1.4rem;padding:1.5rem;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.about p{margin:0 0 1rem;color:var(--muted)}.about p:first-child{color:var(--ink);font-size:1.2rem}
+.about p:last-child{color:var(--ink);margin:0;font-family:"Instrument Serif",serif;font-style:italic;font-size:1.6rem;line-height:1.2}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;padding:0;margin:0;list-style:none}
+.chips li{padding:.2rem .85rem;border-radius:99px;border:1px solid var(--bd);font-size:.95rem}
+.proj{transition:transform .2s,border-color .2s}
+.proj:hover{transform:translateY(-4px);border-color:var(--a1)}
+.proj p{color:var(--muted);margin:0 0 .8rem}
+.proj small{color:var(--a1);font-weight:700}
+.quote{font:italic 400 clamp(2rem,6.5vw,3.6rem)/1.1 "Instrument Serif",serif;text-align:center;max-width:44rem;margin:0 auto}
+#focus h2{text-align:center}
+.tl{border-left:1px solid var(--bd);margin-left:.4rem}
+.tl div{position:relative;padding:0 0 1.6rem 1.5rem}
+.tl div::before{content:"";position:absolute;left:-5px;top:.55rem;width:9px;height:9px;border-radius:50%;background:var(--a1);box-shadow:0 0 12px var(--a1)}
+.tl b{display:block;font-weight:700}.tl span{color:var(--muted)}
+#contact{text-align:center}
+#contact .card{padding:3rem 1.5rem}
+.form{display:grid;gap:1rem;text-align:left;max-width:36rem;margin:1.75rem auto 0}
+.form .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1rem}
+.form label{display:grid;gap:.35rem;font-weight:700;font-size:.95rem}
+.form input,.form textarea{font:inherit;font-weight:400;color:var(--ink);background:var(--glass);border:1px solid var(--bd);border-radius:.9rem;padding:.75rem 1rem;width:100%;resize:vertical}
+.form input:focus,.form textarea:focus{outline:none;border-color:var(--a1);box-shadow:0 0 0 3px color-mix(in srgb,var(--a1) 30%,transparent)}
+.form ::placeholder{color:var(--muted)}
+.form button{justify-self:start;cursor:pointer;font:inherit;font-weight:700;border:0}
+.pill a.go,.pill a.go:hover{background:linear-gradient(120deg,var(--a1),var(--a2));color:var(--on);font-weight:700}
+footer{text-align:center;color:var(--muted);padding:1rem 1rem 3rem;font-size:.95rem}
+</style>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i></i><i></i></div>
+<nav><div class="pill"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#focus">Focus</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a><a class="go" href="#contact">Let’s connect</a></div></nav>
+
+<section id="home">
+<h1>Aditi Malu</h1>
+<p class="role">B.Tech CSE (Cyber Security) student</p>
+<p class="sub">Technology enthusiast and creative thinker at Karnavati University, turning curiosity into projects, from code to circuits.</p>
+<div class="cta"><a class="btn main" href="#projects">Explore my work</a><a class="btn" href="#contact">Contact me</a></div>
+</section>
+
+<section id="about"><h2>A little about me</h2>
+<div class="card about">
+<p>Hey, I’m Aditi Malu, a technology enthusiast, creative thinker, and someone who loves turning curiosity into something meaningful.</p>
+<p>I’m pursuing a B.Tech in Computer Science and Engineering (Cyber Security) at Karnavati University, exploring the intersection of technology, innovation and creative problem-solving.</p>
+<p>I enjoy experimenting, figuring out how things work, and learning beyond the classroom. Whether it’s programming, cybersecurity concepts, digital projects or design ideas, I find excitement in creating something new.</p>
+<p>I value curiosity over assumptions, practical experience over just theory, and continuous growth over staying in a comfort zone. I’m still discovering my path and building skills that will help me turn ideas into reality.</p>
+<p>Not here to follow just one path. Here to explore, create and make my own.</p></div></section>
+
+<section id="skills"><h2>Skills</h2>
+<div class="grid">
+<div class="card"><h3>Programming</h3><ul class="chips"><li>C</li><li>Python</li><li>HTML</li><li>JavaScript</li><li>CSS</li></ul></div>
+<div class="card"><h3>Hardware</h3><ul class="chips"><li>Arduino Uno</li><li>SolidWorks</li><li>Tinkercad</li></ul></div>
+<div class="card"><h3>Soft skills</h3><ul class="chips"><li>Teamwork</li><li>Communication</li><li>Creativity</li><li>Leadership</li></ul></div>
+</div></section>
+
+<section id="focus"><h2>Current obsession</h2>
+<p class="quote">I’m passionate about understanding digital security and exploring how systems work behind the scenes.</p></section>
+
+<section id="projects"><h2>Projects</h2>
+<div class="grid">
+<article class="card proj"><h3>Land Digitisation</h3><p>Smart India Hackathon project on digitising land records so they are easier to store, verify and access.</p><small>SIH Hackathon</small></article>
+<article class="card proj"><h3>3D JCB</h3><p>A 3D model of a JCB excavator, built to explore how heavy machinery is shaped and put together.</p><small>3D Design</small></article>
+<article class="card proj"><h3>AI Study Mate Assistant</h3><p>An AI assistant that helps students study, understand topics and stay on track.</p><small>Artificial Intelligence</small></article>
+</div></section>
+
+<section id="education"><h2>Education</h2>
+<div class="tl">
+<div><b>B.Tech in Computer Science and Engineering (Cyber Security)</b><span>Currently studying at Karnavati University</span></div>
+<div><b>Class 12</b><span>Mahaveer Senior Secondary School, Udaipur · 85%</span></div>
+<div><b>Class 10</b><span>St Paul’s Senior Secondary School, Pratapgarh · 75%</span></div>
+</div></section>
+
+<section id="contact"><div class="card"><h2>Let’s build something together</h2>
+<p class="sub">Connect with me, collaborate on projects or just say hi. I’m open to internships and collaborations.</p>
+<form id="cf" class="form"><div class="row"><label>Your name<input name="n" required placeholder="Riya Sharma"></label><label>Your email<input type="email" name="e" required placeholder="riya@example.com"></label></div><label>Message<textarea name="m" rows="5" required placeholder="Hi Aditi, I’d love to connect…"></textarea></label><button class="btn main" type="submit">Send message</button></form>
+<div class="cta"><a class="btn main" href="mailto:you@example.com">Email me</a><a class="btn" href="https://github.com/">GitHub</a><a class="btn" href="https://linkedin.com/">LinkedIn</a></div></div></section>
+<footer>© 2026 Aditi Malu</footer>
+<script>
+document.getElementById('cf').addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target,a=document.createElement('a');
+a.href='mailto:you@example.com?subject='+encodeURIComponent('Message from '+f.n.value)+'&body='+encodeURIComponent(f.m.value+'\n\n'+f.n.value+' ('+f.e.value+')');
+document.body.appendChild(a);a.click();a.remove()});
+</script>
+</body>
+</html>
